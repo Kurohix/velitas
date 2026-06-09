@@ -12,6 +12,12 @@
   --font-pirate:  'Cinzel', Georgia, serif;
   --font-space:   'Space Grotesk', system-ui, sans-serif;
   --font-floral:  'Cormorant Garamond', Georgia, serif;
+  --font-romance:  'Fraunces', Georgia, serif;
+  --font-gala:     'Playfair Display', Georgia, serif;
+  --font-fiesta:   'Baloo 2', 'Hanken Grotesk', system-ui, sans-serif;
+  --font-tropical: 'Quicksand', system-ui, sans-serif;
+  --font-dulce:    'Comfortaa', system-ui, sans-serif;
+  --font-bosque:   'Spectral', Georgia, serif;
 
   /* Theme display font slot — defaults to base, overridden per theme */
   --font-theme-display: var(--font-display);

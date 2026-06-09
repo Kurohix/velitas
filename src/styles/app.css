@@ -34,3 +34,16 @@ button { font-family: inherit; }
     min-height: auto;
   }
 }
+
+/* "Crea la tuya" entra suave tras revelarse la felicitación (no de golpe).
+   Solo se anima opacidad para no bloquear el transform de centrado/press. */
+.vel-crea {
+  opacity: 0;
+  animation: vel-crea-in 460ms ease 720ms forwards;
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.vel-crea:active { transform: translateX(-50%) scale(0.97); }
+@keyframes vel-crea-in { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .vel-crea { animation-delay: 250ms; }
+}

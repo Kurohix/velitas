@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { GreetingCard } from './components/velitas/GreetingCard.jsx'
+import { CandleScene } from './components/velitas/CandleScene.jsx'
 import { TemplateCard } from './components/velitas/TemplateCard.jsx'
 import { Button } from './components/core/Button.jsx'
 import { IconButton } from './components/core/IconButton.jsx'
@@ -10,9 +11,15 @@ import { Cake, User, Calendar, Link as LinkIcon, Share, Download, Copy, Check, S
 
 /* ---- Datos en el HASH de la URL (sin backend): #t=&n=&d=&m=&from= ---- */
 const TEMPLATES = [
-  { k: 'pirate', name: 'Aventura pirata', tag: 'Mar y tesoros' },
-  { k: 'space',  name: 'Galáctico',       tag: 'Estrellas y neón' },
-  { k: 'floral', name: 'Floral pastel',   tag: 'Suave y romántico' },
+  { k: 'pirate',   name: 'Aventura pirata', tag: 'Mar y tesoros' },
+  { k: 'space',    name: 'Galáctico',       tag: 'Estrellas y neón' },
+  { k: 'floral',   name: 'Floral pastel',   tag: 'Suave y delicado' },
+  { k: 'romance',  name: 'Amor',            tag: 'Para tu pareja' },
+  { k: 'fiesta',   name: 'Fiesta',          tag: 'Para tu mejor amigx' },
+  { k: 'tropical', name: 'Tropical',        tag: 'Verano y playa' },
+  { k: 'gala',     name: 'Gala',            tag: 'Elegante y de gala' },
+  { k: 'dulce',    name: 'Dulce',           tag: 'Para los más peques' },
+  { k: 'bosque',   name: 'Jardín',          tag: 'Botánico y natural' },
 ]
 
 function parseHash() {
@@ -69,9 +76,15 @@ export default function App() {
 /* ============================ FELICITACIÓN ============================ */
 function Greeting({ onCreate }) {
   const d = parseHash()
+  // Penumbra con velitas → al soplar, se revela la tarjeta con confeti.
+  const [celebrating, setCelebrating] = useState(false)  // dispara reveal + confeti
+  const [sceneUp, setSceneUp] = useState(true)           // escena montada (se disuelve encima)
+
   return (
     <div className="vel-app" style={{ padding: 0, alignItems: 'stretch' }}>
       <div style={{ position: 'relative', width: '100%', minHeight: '100dvh', display: 'flex' }}>
+        {/* La tarjeta vive debajo desde el inicio; su reveal se dispara al soplar
+            para que el cambio penumbra→celebración sea un crossfade sin cortes. */}
         <GreetingCard
           theme={d.theme}
           name={d.name || 'tu nombre aquí'}
@@ -79,23 +92,38 @@ function Greeting({ onCreate }) {
           message={d.message}
           fromName={d.from}
           fullBleed
+          celebrate={celebrating}
+          reveal={celebrating}
         />
-        <button
-          type="button"
-          onClick={onCreate}
-          aria-label="Crea la tuya con Velitas"
-          style={{
-            position: 'fixed', left: '50%', bottom: 'calc(env(safe-area-inset-bottom, 0px) + 18px)',
-            transform: 'translateX(-50%)', zIndex: 20,
-            display: 'inline-flex', alignItems: 'center', gap: 8,
-            padding: '11px 18px', borderRadius: 'var(--radius-pill)',
-            background: 'var(--t-accent)', color: 'var(--t-bg)', border: 'none',
-            fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 14,
-            boxShadow: 'var(--shadow-lg)', cursor: 'pointer',
-          }}
-        >
-          <Sparkles size={16} /> Crea la tuya
-        </button>
+
+        {sceneUp && (
+          <CandleScene
+            theme={d.theme}
+            name={d.name}
+            onReveal={() => setCelebrating(true)}
+            onDone={() => setSceneUp(false)}
+          />
+        )}
+
+        {celebrating && (
+          <button
+            type="button"
+            onClick={onCreate}
+            aria-label="Crea la tuya con Velitas"
+            className="vel-crea"
+            style={{
+              position: 'fixed', left: '50%', bottom: 'calc(env(safe-area-inset-bottom, 0px) + 18px)',
+              transform: 'translateX(-50%)', zIndex: 20,
+              display: 'inline-flex', alignItems: 'center', gap: 8,
+              padding: '11px 18px', borderRadius: 'var(--radius-pill)',
+              background: 'var(--t-accent)', color: 'var(--t-bg)', border: 'none',
+              fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 14,
+              boxShadow: 'var(--shadow-lg)', cursor: 'pointer',
+            }}
+          >
+            <Sparkles size={16} /> Crea la tuya
+          </button>
+        )}
       </div>
     </div>
   )

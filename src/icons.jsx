@@ -18,3 +18,5 @@ export const Copy = (p) => <S {...p}><rect x="9" y="9" width="11" height="11" rx
 export const Check = (p) => <S {...p}><polyline points="20 6 9 17 4 12" /></S>
 export const Sparkles = (p) => <S {...p}><path d="M12 3l1.8 4.7L18.5 9.5 13.8 11.3 12 16l-1.8-4.7L5.5 9.5l4.7-1.8z" /><path d="M19 14l.7 1.8L21.5 16.5 19.7 17.2 19 19l-.7-1.8L16.5 16.5l1.8-.7z" /></S>
 export const ArrowLeft = (p) => <S {...p}><path d="M19 12H5M12 19l-7-7 7-7" /></S>
+export const Mic = (p) => <S {...p}><rect x="9" y="2" width="6" height="12" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></S>
+export const Wind = (p) => <S {...p}><path d="M3 8h11a2.5 2.5 0 1 0-2.5-2.5M3 16h13a2.5 2.5 0 1 1-2.5 2.5M3 12h7a2 2 0 1 0-2-2" /></S>

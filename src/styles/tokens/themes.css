@@ -91,3 +91,143 @@
   --t-confetti-4: #B9A6D9;
   --t-eyebrow-tracking: 0.26em;
 }
+
+/* ---------- 4 · Amor — para tu pareja: vino, rosa, oro ---------- */
+.theme-romance {
+  --t-display: var(--font-romance);
+  --t-bg:   #2A0E1A;
+  --t-bg-2: #3D1226;
+  --t-bg-image:
+    radial-gradient(110% 80% at 50% -10%, rgba(232,96,127,0.22), transparent 60%),
+    radial-gradient(80% 60% at 82% 112%, rgba(226,163,60,0.14), transparent 60%);
+  --t-card:     #FBEFF2;
+  --t-card-2:   #F6E2E8;
+  --t-ink:      #3A1421;
+  --t-ink-soft: #7A4356;
+  --t-ink-invert: #FBEAEF;  /* dark bg → light text */
+  --t-accent:   #E8607F;  /* rosa pasión */
+  --t-accent-2: #E2A33C;  /* oro */
+  --t-glow:     rgba(232,96,127,0.50);
+  --t-confetti-1: #E8607F;
+  --t-confetti-2: #E2A33C;
+  --t-confetti-3: #F4C9D4;
+  --t-confetti-4: #C2455F;
+  --t-eyebrow-tracking: 0.24em;
+}
+
+/* ---------- 5 · Fiesta — para tu mejor amigx: pop multicolor ---------- */
+.theme-fiesta {
+  --t-display: var(--font-fiesta);
+  --t-bg:   #FFF4E6;
+  --t-bg-2: #FFE9D2;
+  --t-bg-image:
+    radial-gradient(58% 48% at 12% 16%, rgba(242,86,106,0.20), transparent 62%),
+    radial-gradient(54% 46% at 88% 20%, rgba(46,140,132,0.18), transparent 62%),
+    radial-gradient(60% 50% at 50% 112%, rgba(123,91,224,0.18), transparent 62%);
+  --t-card:     #FFFFFF;
+  --t-card-2:   #FFF8F0;
+  --t-ink:      #3A2A1A;
+  --t-ink-soft: #7A6552;
+  --t-ink-invert: #3A2A1A;  /* light bg → dark text */
+  --t-accent:   #F2566A;  /* coral */
+  --t-accent-2: #7B5BE0;  /* violeta fiesta */
+  --t-glow:     rgba(242,86,106,0.40);
+  --t-confetti-1: #F2566A;
+  --t-confetti-2: #E2A33C;
+  --t-confetti-3: #2E8C84;
+  --t-confetti-4: #7B5BE0;
+  --t-eyebrow-tracking: 0.20em;
+}
+
+/* ---------- 6 · Tropical — verano y playa: selva + atardecer ---------- */
+.theme-tropical {
+  --t-display: var(--font-tropical);
+  --t-bg:   #0E5247;
+  --t-bg-2: #15705C;
+  --t-bg-image:
+    radial-gradient(100% 70% at 72% -6%, rgba(255,170,90,0.30), transparent 60%),
+    radial-gradient(60% 50% at 14% 30%, rgba(94,210,180,0.20), transparent 58%);
+  --t-card:     #FFF6EC;
+  --t-card-2:   #FDEAD6;
+  --t-ink:      #18403A;
+  --t-ink-soft: #4E6E64;
+  --t-ink-invert: #FFF3E6;  /* dark teal → light text */
+  --t-accent:   #FF9E4A;  /* mango / atardecer */
+  --t-accent-2: #5ED2B4;  /* agua */
+  --t-glow:     rgba(255,158,74,0.50);
+  --t-confetti-1: #FF9E4A;
+  --t-confetti-2: #5ED2B4;
+  --t-confetti-3: #FF6F61;
+  --t-confetti-4: #FFD27A;
+  --t-eyebrow-tracking: 0.22em;
+}
+
+/* ---------- 7 · Gala — elegante / milestone: tinta + oro foil ---------- */
+.theme-gala {
+  --t-display: var(--font-gala);
+  --t-bg:   #14110D;
+  --t-bg-2: #1F1A12;
+  --t-bg-image:
+    radial-gradient(120% 80% at 50% -10%, rgba(212,175,90,0.18), transparent 60%),
+    repeating-linear-gradient(135deg, rgba(212,175,90,0.05) 0 1px, transparent 1px 16px);
+  --t-card:     #F7F1E4;
+  --t-card-2:   #EFE6D2;
+  --t-ink:      #2A2317;
+  --t-ink-soft: #5E5340;
+  --t-ink-invert: #F4ECDA;  /* dark bg → light text */
+  --t-accent:   #D4AF5A;  /* oro */
+  --t-accent-2: #B8893E;  /* oro profundo */
+  --t-glow:     rgba(212,175,90,0.50);
+  --t-confetti-1: #D4AF5A;
+  --t-confetti-2: #EBD6A0;
+  --t-confetti-3: #B8893E;
+  --t-confetti-4: #F7F1E4;
+  --t-eyebrow-tracking: 0.32em;
+}
+
+/* ---------- 8 · Dulce — para los más peques: pastel arcoíris ---------- */
+.theme-dulce {
+  --t-display: var(--font-dulce);
+  --t-bg:   #FFF1F7;
+  --t-bg-2: #EEF4FF;
+  --t-bg-image:
+    radial-gradient(56% 46% at 16% 14%, rgba(255,158,196,0.24), transparent 60%),
+    radial-gradient(52% 44% at 86% 18%, rgba(127,200,232,0.22), transparent 60%),
+    radial-gradient(58% 48% at 50% 114%, rgba(255,217,138,0.22), transparent 60%);
+  --t-card:     #FFFFFF;
+  --t-card-2:   #FFF7FB;
+  --t-ink:      #5A4660;
+  --t-ink-soft: #8E7C95;
+  --t-ink-invert: #5A4660;  /* light bg → dark text */
+  --t-accent:   #FF9EC4;  /* rosa caramelo */
+  --t-accent-2: #7FC8E8;  /* cielo */
+  --t-glow:     rgba(255,158,196,0.40);
+  --t-confetti-1: #FF9EC4;
+  --t-confetti-2: #7FC8E8;
+  --t-confetti-3: #9FE0B0;
+  --t-confetti-4: #FFD98A;
+  --t-eyebrow-tracking: 0.20em;
+}
+
+/* ---------- 9 · Jardín — botánico / natural: bosque + terracota ---------- */
+.theme-bosque {
+  --t-display: var(--font-bosque);
+  --t-bg:   #20342A;
+  --t-bg-2: #2C4636;
+  --t-bg-image:
+    radial-gradient(110% 80% at 50% -10%, rgba(210,180,120,0.16), transparent 60%),
+    radial-gradient(70% 50% at 86% 112%, rgba(143,176,122,0.18), transparent 60%);
+  --t-card:     #F4EFE2;
+  --t-card-2:   #EAE2CF;
+  --t-ink:      #2A3A2E;
+  --t-ink-soft: #5A6B58;
+  --t-ink-invert: #F2ECDD;  /* dark green → light text */
+  --t-accent:   #C9883E;  /* terracota dorada */
+  --t-accent-2: #8FB07A;  /* salvia */
+  --t-glow:     rgba(201,136,62,0.42);
+  --t-confetti-1: #C9883E;
+  --t-confetti-2: #8FB07A;
+  --t-confetti-3: #E0C893;
+  --t-confetti-4: #6E9468;
+  --t-eyebrow-tracking: 0.26em;
+}
