@@ -1,0 +1,13 @@
+/* ============================================================
+   Velitas — Fonts
+   Webfonts are loaded from Google Fonts. The @import lines below
+   pull in CSS that declares the @font-face rules (src -> fonts.gstatic.com).
+   Base UI:   Fredoka (display — fun & rounded, very legible) + Hanken Grotesk (body) + Space Mono
+   Pirate:    Cinzel (engraved, nautical/treasure)
+   Space:     Space Grotesk (modern, cosmic)
+   Floral:    Cormorant Garamond (romantic high-contrast serif)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap');

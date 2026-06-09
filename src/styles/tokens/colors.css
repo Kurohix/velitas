@@ -1,0 +1,68 @@
+/* ============================================================
+   Velitas — Color tokens
+   Base brand = the app chrome (editor). Warm, festive, elegant.
+   Per-theme palettes live in themes.css and override the --t-* tokens.
+   ============================================================ */
+
+:root {
+  /* --- Base palette: warm cream + flame coral + candle gold --- */
+  --cream-50:  #FFFDF8;
+  --cream-100: #FBF5EA;
+  --cream-200: #F4E9D6;
+  --cream-300: #EBDBC1;
+
+  --ink-900: #2A2018;   /* warm near-black */
+  --ink-700: #4A3D31;
+  --ink-500: #6E5F50;
+  --ink-300: #A99B8B;
+  --ink-200: #CcBFAE;
+
+  --coral-700: #C4304A;
+  --coral-600: #E23F58;
+  --coral-500: #F2566A;  /* flame — primary */
+  --coral-400: #FF8090;
+  --coral-100: #FCE2E4;
+
+  --gold-600: #C9882B;
+  --gold-500: #E2A33C;   /* candle gold — accent */
+  --gold-400: #F0BE63;
+  --gold-100: #FBEFD6;
+
+  --teal-600: #246B65;
+  --teal-500: #2E8C84;   /* festive secondary */
+  --teal-100: #D9EDE9;
+
+  --success: #2E8C5A;
+  --warning: #D98A1F;
+  --danger:  #D6394C;
+
+  /* --- Semantic aliases (base / app chrome) --- */
+  --bg:            var(--cream-100);
+  --surface:       var(--cream-50);
+  --surface-2:     var(--cream-200);
+  --surface-sunk:  var(--cream-100);
+
+  --text:          var(--ink-900);
+  --text-muted:    var(--ink-500);
+  --text-subtle:   var(--ink-300);
+  --text-on-primary: #FFFFFF;
+  --text-on-accent:  var(--ink-900);
+
+  --border:        var(--cream-300);
+  --border-strong: var(--ink-200);
+
+  --primary:       var(--coral-500);
+  --primary-hover: var(--coral-600);
+  --primary-press: var(--coral-700);
+  --primary-soft:  var(--coral-100);
+
+  --accent:        var(--gold-500);
+  --accent-hover:  var(--gold-600);
+  --accent-soft:   var(--gold-100);
+
+  --ring:          color-mix(in srgb, var(--coral-500) 45%, transparent);
+
+  /* WhatsApp brand (used only on the share button) */
+  --whatsapp: #25D366;
+  --whatsapp-hover: #1FB857;
+}

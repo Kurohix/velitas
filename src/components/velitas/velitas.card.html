@@ -1,0 +1,59 @@
+<!-- @dsCard group="Components" viewport="700x780" name="Velitas — template selector & greeting" subtitle="TemplateCard picker, Confetti, and the animated GreetingCard" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin: 0; background: var(--bg); font-family: var(--font-body); color: var(--text); }
+  .wrap { padding: 26px 28px; display: flex; flex-direction: column; gap: 22px; }
+  .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-subtle); font-weight: 700; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .cardbox { height: 480px; border-radius: var(--radius-2xl); overflow: hidden; box-shadow: var(--shadow-lg); }
+  i[data-lucide] { width: 1em; height: 1em; }
+</style>
+</head>
+<body>
+<div id="root" class="wrap"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script src="https://unpkg.com/lucide@0.456.0/dist/umd/lucide.min.js"></script>
+<script type="text/babel">
+  const { TemplateCard, GreetingCard } = window.VelitasDesignSystem_5f675c;
+  function Demo() {
+    const [theme, setTheme] = React.useState('pirate');
+    const templates = [
+      { k: 'pirate', name: 'Aventura pirata', tag: 'Mar y tesoros' },
+      { k: 'space',  name: 'Galáctico',       tag: 'Estrellas y neón' },
+      { k: 'floral', name: 'Floral pastel',   tag: 'Suave y romántico' },
+    ];
+    const copy = {
+      pirate: { name: 'Lucía', msg: 'Que este nuevo año te traiga tesoros, mares en calma y mil aventuras.' },
+      space:  { name: 'Lucía', msg: 'Brilla fuerte: hoy el universo entero celebra contigo.' },
+      floral: { name: 'Lucía', msg: 'Que florezca todo lo bonito que mereces. ¡Feliz cumpleaños!' },
+    }[theme];
+    return (
+      <>
+        <span className="lbl">Selector de plantilla</span>
+        <div className="grid" role="radiogroup">
+          {templates.map(t => (
+            <TemplateCard key={t.k} theme={t.k} name={t.name} tagline={t.tag}
+              selected={theme === t.k} onSelect={() => setTheme(t.k)} />
+          ))}
+        </div>
+        <span className="lbl">Felicitación · tema “{theme}”</span>
+        <div className="cardbox">
+          <GreetingCard key={theme} theme={theme} fullBleed name={copy.name}
+            date="8 de junio" message={copy.msg} fromName="Mateo" />
+        </div>
+      </>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+  setTimeout(() => window.lucide && window.lucide.createIcons(), 80);
+</script>
+</body>
+</html>

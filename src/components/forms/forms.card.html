@@ -1,0 +1,40 @@
+<!-- @dsCard group="Components" viewport="700x360" name="Form fields" subtitle="Input (with icon, optional, error) + Textarea with counter" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin: 0; background: var(--bg); font-family: var(--font-body); color: var(--text); }
+  .wrap { padding: 26px 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+  i[data-lucide] { width: 1em; height: 1em; }
+</style>
+</head>
+<body>
+<div id="root" class="wrap"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script src="https://unpkg.com/lucide@0.456.0/dist/umd/lucide.min.js"></script>
+<script type="text/babel">
+  const { Input, Textarea } = window.VelitasDesignSystem_5f675c;
+  function Demo() {
+    const [msg, setMsg] = React.useState('¡Que cumplas muchos más, llenos de aventuras!');
+    return (
+      <>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+          <Input label="¿Quién cumple años?" placeholder="Ej. Lucía" icon={<i data-lucide="cake"></i>} defaultValue="Lucía" />
+          <Input label="Fecha" optional type="text" placeholder="8 de junio" icon={<i data-lucide="calendar"></i>} />
+          <Input label="Tu correo" error="Ese correo no parece válido" defaultValue="hola@" />
+        </div>
+        <Textarea label="Tu mensaje" helper="Lo verá al abrir el enlace." maxLength={120} value={msg} onChange={(e) => setMsg(e.target.value)} rows={6} />
+      </>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+  setTimeout(() => window.lucide && window.lucide.createIcons(), 60);
+</script>
+</body>
+</html>

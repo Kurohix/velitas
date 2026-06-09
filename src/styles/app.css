@@ -1,0 +1,36 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+#root { display: flex; }
+button { font-family: inherit; }
+
+/* App shell: a centered mobile-width column on the cream surface */
+.vel-app {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+}
+.vel-editor-wrap {
+  width: 100%;
+  max-width: var(--container-app);
+  min-height: 100%;
+  background: var(--bg);
+}
+@media (min-width: 480px) {
+  .vel-app { padding: 24px 16px; align-items: flex-start; }
+  .vel-editor-wrap {
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    min-height: auto;
+  }
+}

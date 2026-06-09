@@ -1,0 +1,50 @@
+/* ============================================================
+   Velitas — Typography tokens
+   ============================================================ */
+
+:root {
+  /* Families */
+  --font-display: 'Fredoka', 'Hanken Grotesk', system-ui, sans-serif;
+  --font-body:    'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono:    'Space Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  /* Per-theme display fonts (referenced by themes.css) */
+  --font-pirate:  'Cinzel', Georgia, serif;
+  --font-space:   'Space Grotesk', system-ui, sans-serif;
+  --font-floral:  'Cormorant Garamond', Georgia, serif;
+
+  /* Theme display font slot — defaults to base, overridden per theme */
+  --font-theme-display: var(--font-display);
+
+  /* Type scale (mobile-first, fluid where it matters) */
+  --text-2xs: 0.6875rem; /* 11px — footnote / "hecho con Velitas" */
+  --text-xs:  0.75rem;   /* 12px */
+  --text-sm:  0.875rem;  /* 14px */
+  --text-md:  1rem;      /* 16px — body base */
+  --text-lg:  1.125rem;  /* 18px */
+  --text-xl:  1.375rem;  /* 22px */
+  --text-2xl: 1.75rem;   /* 28px */
+  --text-3xl: 2.25rem;   /* 36px */
+  --text-4xl: 3rem;      /* 48px */
+  /* hero name on the card — large & predictable inside mobile frames */
+  --text-hero: 3.25rem; /* @kind spacing */
+
+  /* Weights */
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semibold:600;
+  --weight-bold:    700;
+  --weight-black:   800;
+
+  /* Line heights */
+  --leading-tight:  1.08;
+  --leading-snug:   1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed:1.65;
+
+  /* Letter spacing */
+  --tracking-tight:  -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.04em;
+  --tracking-wider:  0.12em;  /* Cinzel/eyebrow caps */
+}

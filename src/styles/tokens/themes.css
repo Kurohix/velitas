@@ -1,0 +1,93 @@
+/* ============================================================
+   Velitas — Themes (plantillas)
+   Each theme is a scope class that overrides a fixed contract of
+   --t-* tokens. To add a new template, copy one block and restyle.
+
+   THEME TOKEN CONTRACT
+   --------------------
+   --t-display      display font for the birthday name
+   --t-bg / --t-bg-2   page background stops (gradient)
+   --t-bg-image     decorative layered background (set to `none` to skip)
+   --t-card         greeting-card surface
+   --t-ink          primary text on the card
+   --t-ink-soft     secondary text on the card
+   --t-accent       main festive accent (buttons, name glow)
+   --t-accent-2     secondary accent
+   --t-glow         soft halo behind the hero name
+   --t-confetti-1..4   confetti / decoration colors
+   --t-eyebrow-tracking  letter-spacing for the small eyebrow caps
+   ============================================================ */
+
+/* ---------- 1 · Aventura pirata — sea, maps, gold, wood ---------- */
+.theme-pirate {
+  --t-display: var(--font-pirate);
+  --t-bg:   #0E2A3B;
+  --t-bg-2: #14384A;
+  --t-bg-image:
+    radial-gradient(120% 80% at 50% -10%, rgba(231,178,74,0.16), transparent 60%),
+    repeating-linear-gradient(135deg, rgba(231,178,74,0.04) 0 2px, transparent 2px 14px);
+  --t-card:     #F3E3C4;  /* parchment */
+  --t-card-2:   #EBD6AE;
+  --t-ink:      #3A2A1A;
+  --t-ink-soft: #6E5536;
+  --t-ink-invert: #F4E9D2;
+  --t-accent:   #E7B24A;  /* gold */
+  --t-accent-2: #2E8C84;  /* sea teal */
+  --t-wood:     #8A5A33;
+  --t-glow:     rgba(231,178,74,0.45);
+  --t-confetti-1: #E7B24A;
+  --t-confetti-2: #C98B4B;
+  --t-confetti-3: #2E8C84;
+  --t-confetti-4: #F3E3C4;
+  --t-eyebrow-tracking: 0.22em;
+}
+
+/* ---------- 2 · Espacial / galáctico — stars, nebula, neon ---------- */
+.theme-space {
+  --t-display: var(--font-space);
+  --t-bg:   #0B0A1F;
+  --t-bg-2: #160F33;
+  --t-bg-image:
+    radial-gradient(90% 70% at 80% 0%, rgba(255,106,213,0.20), transparent 55%),
+    radial-gradient(80% 60% at 10% 30%, rgba(84,230,255,0.16), transparent 55%),
+    radial-gradient(60% 50% at 50% 100%, rgba(155,107,255,0.22), transparent 60%);
+  --t-card:     rgba(22,20,51,0.72);  /* glass */
+  --t-card-2:   rgba(36,30,74,0.85);
+  --t-ink:      #F4F2FF;
+  --t-ink-soft: #B9B4E0;
+  --t-ink-invert: #F4F2FF;  /* dark-theme greeting bg: text stays light */
+  --t-accent:   #54E6FF;  /* neon cyan */
+  --t-accent-2: #FF6AD5;  /* neon magenta */
+  --t-violet:   #9B6BFF;
+  --t-glow:     rgba(84,230,255,0.55);
+  --t-confetti-1: #54E6FF;
+  --t-confetti-2: #FF6AD5;
+  --t-confetti-3: #9B6BFF;
+  --t-confetti-4: #FFFFFF;
+  --t-eyebrow-tracking: 0.3em;
+}
+
+/* ---------- 3 · Floral pastel — soft, romantic, watercolor ---------- */
+.theme-floral {
+  --t-display: var(--font-floral);
+  --t-bg:   #FFF6F4;
+  --t-bg-2: #F7EEF7;
+  --t-bg-image:
+    radial-gradient(70% 55% at 15% 10%, rgba(224,138,160,0.18), transparent 60%),
+    radial-gradient(70% 55% at 90% 30%, rgba(185,166,217,0.18), transparent 60%),
+    radial-gradient(80% 60% at 50% 110%, rgba(156,192,166,0.20), transparent 60%);
+  --t-card:     #FFFFFF;
+  --t-card-2:   #FFFBFA;
+  --t-ink:      #5B4453;  /* plum-brown */
+  --t-ink-soft: #927F8C;
+  --t-ink-invert: #5B4453;  /* light-theme card: text stays dark plum on blush bg */
+  --t-accent:   #E08AA0;  /* rose */
+  --t-accent-2: #9CC0A6;  /* sage */
+  --t-lavender: #B9A6D9;
+  --t-glow:     rgba(224,138,160,0.40);
+  --t-confetti-1: #E08AA0;
+  --t-confetti-2: #F2C0A8;
+  --t-confetti-3: #9CC0A6;
+  --t-confetti-4: #B9A6D9;
+  --t-eyebrow-tracking: 0.26em;
+}
